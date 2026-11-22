@@ -218,66 +218,32 @@
       "hpu": "video"
     },
     {
-      "title": "@pavelpikta",
+      "title": "LampacNG",
       "results": [
         {
-          "name": "Jellyfin",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/pavelpikta/jellyfin.js",
-          "descr": "Библиотека Jellyfin в Lampa: фильмы и сериалы, продолжить просмотр, постеры TMDB, выбор пользователя.",
+          "name": "Sync LampacNG",
+          "author": "LampacNG",
+          "link": "http://192.168.1.11:9120/sync/js/111",
+          "descr": "Sync LampacNG",
           "version": "1.0.0"
         },
         {
-          "name": "TMDB Content Filter",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/pavelpikta/tmdb-content-filter.js",
-          "descr": "Скрывает фильмы и сериалы выбранных регионов в каталогах TMDB и CUB по коду страны и оригинальному языку.",
+          "name": "Backup LampacNG",
+          "author": "LampacNG",
+          "link": "http://192.168.1.11:9120/backup/js/111",
+          "descr": "Backup LampacNG",
           "version": "1.0.0"
         },
         {
-          "name": "Интерфейс мод",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/interface_mod.js",
-          "descr": "Темы, стили карточки и торрентов, кнопки онлайн, локализованные статусы сезонов TMDB и другие улучшения интерфейса.",
-          "version": "4.0.0"
-        },
-        {
-          "name": "No Autostart",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/no-autostart.js",
-          "descr": "Отключает автоматический запуск воспроизведения торрента при открытии одного файла.",
-          "version": "1.0.0"
-        },
-        {
-          "name": "Torrent Styles MOD V2",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/torrent_styles_v2.js",
-          "descr": "Улучшенные стили для списка торрентов. Цветная индикация битрейта, сидов, пиров и размера.",
-          "version": "2.0.0"
-        },
-        {
-          "name": "Navigation Bar",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/navigation_bar.js",
-          "descr": "Добавляет кнопки из бокового меню Lampa в навигационную панель на мобильных устройствах. Позволяет настраивать отображение кнопок через настройки плагина.",
-          "version": "1.0.0"
-        },
-        {
-          "name": "No MIC",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/no-mic.js",
-          "descr": "Скрывает кнопку микрофона во встроенной клавиатуре и восстанавливает фокус на поле ввода после удаления виджета. Back на пульте закрывает клавиатуру без выхода из экрана.",
-          "available_lampa": 1
-        },
-        {
-          "name": "LG webOS (виджет)",
-          "author": "@pavelpikta",
-          "link": "https://lampaplugins.github.io/store/lg.js",
-          "descr": "Для телевизоров LG: режим ТВ-платформы и запись в localStorage списка зеркал для виджета (lampa.mx, lampa.byskaz.ru).",
+          "name": "EpWatch LampacNG",
+          "author": "LampacNG",
+          "link": "http://192.168.1.11:9120/epwatch.js",
+          "descr": "EpWatch LampacNG",
           "version": "1.0.0"
         }
+        
       ],
-      "hpu": "pavelpikta"
+      "hpu": "LampacNG"
     },
     {
       "title": "Управление",
