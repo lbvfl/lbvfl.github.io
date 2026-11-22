@@ -225,21 +225,21 @@
           "author": "LampacNG",
           "link": "http://192.168.1.11:9120/sync/js/111",
           "descr": "Sync LampacNG",
-          "version": "1.0.0"
+          "available_lampa": 1
         },
         {
           "name": "Backup LampacNG",
           "author": "LampacNG",
           "link": "http://192.168.1.11:9120/backup/js/111",
           "descr": "Backup LampacNG",
-          "version": "1.0.0"
+          "available_lampa": 1
         },
         {
           "name": "EpWatch LampacNG",
           "author": "LampacNG",
           "link": "http://192.168.1.11:9120/epwatch.js",
           "descr": "EpWatch LampacNG",
-          "version": "1.0.0"
+          "available_lampa": 1
         }
         
       ],
