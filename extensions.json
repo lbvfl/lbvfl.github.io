@@ -161,6 +161,13 @@
           "available_lampa": 1
         },
         {
+          "name": "GPBX",
+          "author": "@gpbx",
+          "link": "https://gpbx.me/w",
+          "descr": "Фільми та серіали.",
+          "available_lampa": 1
+        },
+        {
           "name": "MODS's",
           "author": "@modss_group",
           "link": "http://lampa.stream/modss",
