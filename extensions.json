@@ -40,6 +40,13 @@
           "available_lampa": 1
         },
         {
+          "name": "Kinohub-vision",
+          "author": "@bazarnetua",
+          "link": "http://lampaua.mooo.com/kinohub-vision.js",
+          "descr": "http://lampaua.mooo.com/kinohub-vision.js",
+          "available_lampa": 1
+        },
+        {
           "name": "cinema",
           "author": "@doccerino",
           "link": "https://minionmer-oss.github.io/lampa-cinema-skin/cinema.js",
@@ -69,6 +76,13 @@
           "available_lampa": 1
         },
         {
+          "name": "Nova_skin",
+          "author": "@bazarnetua",
+          "link": "http://lampaua.mooo.com/nova_skin_pr.js",
+          "descr": "http://lampaua.mooo.com/nova_skin_pr.js",
+          "available_lampa": 1
+        },
+        {
           "name": "Card overlay",
           "author": "@amikdn",
           "link": "https://amikdn.github.io/card_overlay.js",
@@ -81,6 +95,13 @@
           "author": "@YaroslavFilms",
           "link": "https://yarikrazor-star.github.io/lmp/ydes.js",
           "descr": "Пакет повного кастомного редизайну карток фільмів.",
+          "available_lampa": 1
+        },
+        {
+          "name": "Ярлики вверх",
+          "author": "@",
+          "link": "https://cdn.jsdelivr.net/gh/uahorizon26/Vysota@main/lampa-buttons.js",
+          "descr": "Ярлики вверх в картці",
           "available_lampa": 1
         },
         
