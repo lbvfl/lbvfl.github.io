@@ -40,6 +40,13 @@
           "available_lampa": 1
         },
         {
+          "name": "Lampa View",
+          "author": "@inesteem",
+          "link": "https://notme-si.github.io/lampa-view/lampa.js",
+          "descr": "Новий інтерфейс",
+          "available_lampa": 1
+        },
+        {
           "name": "Kinohub-vision",
           "author": "@bazarnetua",
           "link": "http://lampaua.mooo.com/kinohub-vision.js",
