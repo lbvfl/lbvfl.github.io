@@ -39,7 +39,7 @@
         return [
             (window.Lampa && Lampa.Storage) ? Lampa.Storage.get('player_mpv_path', '') : '',
             (window.Lampa && Lampa.Storage && (Lampa.Storage.get('player_nw_path', '').toLowerCase().indexOf('mpv') > -1)) ? Lampa.Storage.get('player_nw_path', '') : '',
-            'C:\\mpv\\mpv.exe',   
+            'C:\\mpv+\\mpv.exe',   
         ].filter(Boolean);
     }
 
