@@ -164,21 +164,28 @@
           "name": "Rest Lampac",
           "author": "@amikdn",
           "link": "https://amikdn.github.io/o.js",
-          "descr": "Онлайн",
+          "descr": "Онлайн https://amikdn.github.io/o.js",
           "available_lampa": 1
         },
         {
           "name": "onl_lampac",
           "author": "@amikdn",
           "link": "https://amikdn.github.io/onl.js",
-          "descr": "Онлайн",
+          "descr": "Онлайн https://amikdn.github.io/onl.js",
           "available_lampa": 1
         },
         {
           "name": "onl_lampac",
           "author": "@amikdn",
           "link": "https://amikdn.github.io/onl2.js",
-          "descr": "Онлайн",
+          "descr": "Онлайн https://amikdn.github.io/onl2.js",
+          "available_lampa": 1
+        },
+        {
+          "name": "anti-dmca",
+          "author": "@amikdn",
+          "link": "https://amikdn.github.io/anti-dmca.js",
+          "descr": "https://amikdn.github.io/anti-dmca.js",
           "available_lampa": 1
         },
         {
