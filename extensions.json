@@ -40,6 +40,13 @@
           "available_lampa": 1
         },
         {
+          "name": "Movixio-ui",
+          "author": "@movixio",
+          "link": "https://movixio.ru/lampa-main/plugins/movixio-ui.js",
+          "descr": "https://movixio.ru/lampa-main/plugins/movixio-ui.js",
+          "available_lampa": 1
+        },
+        {
           "name": "Lampa View",
           "author": "@inesteem",
           "link": "https://notme-si.github.io/lampa-view/lampa.js",
