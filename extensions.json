@@ -188,11 +188,12 @@
           "descr": "https://amikdn.github.io/anti-dmca.js",
           "available_lampa": 1
         },
+        
         {
-          "name": "Lumiotv",
-          "author": "@lumiotv",
-          "link": "http://lumiotv.top/lu.js",
-          "descr": "Улюблені фільми та серіали у знайомій Lampa. Вибирай джерело, озвучку та доступну якість в одному інтерфейсі.",
+          "name": "Luma Vision",
+          "author": "@lumavision",
+          "link": "https://lumavision.online/f",
+          "descr": "Luma Vision — более 20 источников в одном плагине.",
           "available_lampa": 1
         },
         {
