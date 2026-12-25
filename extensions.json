@@ -188,7 +188,6 @@
           "descr": "https://amikdn.github.io/anti-dmca.js",
           "available_lampa": 1
         },
-        
         {
           "name": "Luma Vision",
           "author": "@lumavision",
@@ -196,6 +195,15 @@
           "descr": "Luma Vision — более 20 источников в одном плагине.",
           "available_lampa": 1
         },
+        {
+          "name": "Luma Vision",
+          "author": "@lumavision",
+          "link": "https://lumavision.online/f",
+          "descr": "Luma Vision — более 20 источников в одном плагине.",
+          "available_lampa": 1
+        },
+        
+        
         {
           "name": "GPBX",
           "author": "@gpbx",
