@@ -154,10 +154,17 @@
           "available_lampa": 1
         },
         {
-          "name": "LampacNG",
+          "name": "LampacNG 1.11",
           "author": "Lampac",
           "link": "http://192.168.1.11:9120/online.js",
           "descr": "Онлайн http://192.168.1.11:9120/online.js",
+          "available_lampa": 1
+        },
+        {
+          "name": "LampacNG 1.10",
+          "author": "Lampac",
+          "link": "http://192.168.1.10:9120/online.js",
+          "descr": "Онлайн http://192.168.1.10:9120/online.js",
           "available_lampa": 1
         },
         {
