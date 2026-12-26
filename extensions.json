@@ -286,10 +286,17 @@
       "title": "LampacNG",
       "results": [
         {
-          "name": "Sync LampacNG",
+          "name": "Sync LampacNG 1.11",
           "author": "LampacNG",
           "link": "http://192.168.1.11:9120/sync/js/111",
-          "descr": "Sync LampacNG",
+          "descr": "Sync LampacNG http://192.168.1.11:9120/sync/js/111",
+          "available_lampa": 1
+        },
+        {
+          "name": "Sync LampacNG 1.10",
+          "author": "LampacNG",
+          "link": "http://192.168.1.10:9120/sync/js/111",
+          "descr": "Sync LampacNG http://192.168.1.10:9120/sync/js/111",
           "available_lampa": 1
         },
         {
